@@ -1,0 +1,9 @@
+/* Basic Tailwind placeholders + accessibility overrides */
+:root{--bg:#f7f7fb;--text:#111;--muted:#6b7280;--accent:#6366F1}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:var(--bg);color:var(--text);}
+.high-contrast { background: #000; color: #fff; }
+.large-text { font-size: 1.25rem; }
+.dyslexia-bg { background: #fffbe6; }
+.reading-ruler { box-shadow: 0 6px 18px rgba(0,0,0,0.08); border-radius:6px; }
+/* simple hide distractions */
+.hide-distractions .sidebar, .hide-distractions .ads { display:none; }
